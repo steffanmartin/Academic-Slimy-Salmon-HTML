@@ -1,0 +1,62 @@
+.footer1-footer1 {
+  display: contents;
+  position: relative;
+}
+ 
+.footer1-footer2 {
+  width: 100%;
+  background-color: #00002a;
+}
+ 
+.footer1-footer-container {
+  width: 100%;
+}
+ 
+.footer1-footer-brand {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.footer1-footer-logo-text {
+  font-size: 2rem;
+  font-family: "Poppins";
+}
+ 
+.footer1-footer-nav-columns {
+  display: flex;
+}
+ 
+.footer1-navlink1 {
+  text-decoration: none;
+}
+ 
+.footer1-navlink2 {
+  text-decoration: none;
+}
+ 
+.footer1-navlink3 {
+  text-decoration: none;
+}
+ 
+.footer1-container1 {
+  display: none;
+}
+ 
+.footer1-container2 {
+  display: contents;
+}
+ 
+.footer1-container3 {
+  display: none;
+}
+ 
+.footer1-container4 {
+  display: contents;
+}
+ 
+
+ 
+
+ 
+
